@@ -9,16 +9,16 @@ else
 fi
 
 # Actualizamos la lista de paquetes
-sudo apt update
+apt update
 
 # Instalamos Apache sin intervencion del usuario
-sudo DEBIAN_FRONTEND=noninteractive apt install -y apache2
+ DEBIAN_FRONTEND=noninteractive apt install -y apache2
 
 # Habilitamos Apache para que arranque automaticamente
-sudo systemctl enable apache2
+systemctl enable apache2
 
 # Iniciamos el servicio Apache
-sudo systemctl start apache2
+systemctl start apache2
 
 # Mostramos un mensaje de confirmacion
 echo "Apache se ha instalado correctamente."
